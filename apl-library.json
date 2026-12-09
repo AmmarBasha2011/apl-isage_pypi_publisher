@@ -1,20 +1,20 @@
 {
-  "name": "isage_pypi_publisher",
-  "package": "isage-pypi-publisher",
-  "version": "1.0.0",
-  "title": "مكتبة isage_pypi_publisher — مكتبة pypi_publisher للغة APL للغة APL",
-  "description": "مكتبة pypi_publisher للغة APL. كلمات عربية للغة APL تلف حزمة pypi_publisher.",
-  "entry": "isage_pypi_publisher_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "isage-pypi-publisher"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "isage_pypi_publisher"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-isage_pypi_publisher"
+ "name": "isage_pypi_publisher",
+ "package": "isage-pypi-publisher",
+ "version": "1.0.0",
+ "title": "مكتبة isage_pypi_publisher للغة APL",
+ "description": "مكتبة pypi_publisher للغة APL. كلمات عربية للغة APL تلف حزمة pypi_publisher.",
+ "entry": "isage_pypi_publisher_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "isage-pypi-publisher"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "isage_pypi_publisher"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-isage_pypi_publisher"
 }
